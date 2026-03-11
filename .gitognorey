@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+.env
+
+# MacOS system files
+.DS_Store
+
+# AI Training Data (CRITICAL: DO NOT UPLOAD THESE)
+checkpoints/
+runs/
+*.pth
+*.pt

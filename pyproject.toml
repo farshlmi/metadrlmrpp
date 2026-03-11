@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "meta_drl_mrpp"
+version = "1.0.0"
+description = "Decentralized Multi-Robot Path Planning using TD3 and ir-sim"
+authors = ["Faris Hilmi <mfhilmi5@graduate.utm.my>"]
+readme = "README.md"
+packages = [{include = "meta_drl_mrpp"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+torch = "*"
+numpy = "*"
+tensorboard = "*"
+ir-sim = "*"
+
+[tool.poetry.scripts]
+multitrain-decentralized = "meta_drl_mrpp.scripts.multitrain_decentralized:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
